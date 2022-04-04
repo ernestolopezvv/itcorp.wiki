@@ -21,3 +21,5 @@
 * [SRS](https://github.com/ernestolopezvv/itcorp/wiki/SRS)
 
 * [WBS](https://github.com/ernestolopezvv/itcorp/wiki/WBS)
+
+* [Diccionario y Estructura de Datos](https://github.com/ernestolopezvv/itcorp/wiki/Diccionario-y-Estructura-de-los-Datos)
