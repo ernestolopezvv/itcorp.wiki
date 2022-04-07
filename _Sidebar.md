@@ -23,3 +23,5 @@
 * [WBS](https://github.com/ernestolopezvv/itcorp/wiki/WBS)
 
 * [Diccionario y Estructura de Datos](https://github.com/ernestolopezvv/itcorp/wiki/Diccionario-y-Estructura-de-los-Datos)
+
+* [Definición de Tecnologías Web](https://github.com/ernestolopezvv/itcorp/wiki/Definici%C3%B3n-de-Tecnolog%C3%ADas-Web)
