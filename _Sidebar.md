@@ -20,9 +20,11 @@
 
 * [Presentación Final](https://github.com/ernestolopezvv/itcorp/wiki/Presentaci%C3%B3n-Final)
 
-**Algo**
+**Software Requirement Specification**
 
 * [SRS](https://github.com/ernestolopezvv/itcorp/wiki/SRS)
+
+**Work Breakdown Structure**
 
 * [WBS](https://github.com/ernestolopezvv/itcorp/wiki/WBS)
 
