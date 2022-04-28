@@ -36,4 +36,4 @@
 
 **Checklist**
 
-** [Checklist](https://github.com/ernestolopezvv/itcorp/wiki/Checklist)
+* [Checklist](https://github.com/ernestolopezvv/itcorp/wiki/Checklist)
