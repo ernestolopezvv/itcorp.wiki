@@ -37,3 +37,7 @@
 **Checklist**
 
 * [Checklist](https://github.com/ernestolopezvv/itcorp/wiki/Checklist)
+
+**Plan Despliegue**
+
+* [Plan de Despliegue](https://github.com/ernestolopezvv/itcorp/wiki/Plan-de-Despliegue)
