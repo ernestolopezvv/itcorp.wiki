@@ -40,4 +40,4 @@
 
 **Plan Despliegue**
 
-* [Plan de Despliegue](https://github.com/ernestolopezvv/itcorp/wiki/Plan-de-Despliegue)
+* [Instrucciones de despliegue](https://github.com/ernestolopezvv/itcorp/wiki/Plan-de-Despliegue)
