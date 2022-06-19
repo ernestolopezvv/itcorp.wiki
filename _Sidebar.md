@@ -29,8 +29,9 @@
 
 **Diseño y Bitácora de Pruebas**
 
-* [Casos de Prueba.xlsx](https://github.com/ernestolopezvv/itcorp/files/8935022/Casos.de.Prueba.xlsx)
+* [Diseño y Bitácora de Pruebas.pdf](https://github.com/ernestolopezvv/itcorp/files/8935032/Diseno.y.Bitacora.de.Pruebas.pdf)
 
+* [Casos de Prueba.xlsx](https://github.com/ernestolopezvv/itcorp/files/8935022/Casos.de.Prueba.xlsx)
 
 * [Pruebas de Aceptacion de Usuario (UAT).xlsx](https://github.com/ernestolopezvv/itcorp/files/8935023/Pruebas.de.Aceptacion.de.Usuario.UAT.xlsx)
 
@@ -41,6 +42,7 @@
 
 * [Instrucciones de despliegue](https://github.com/ernestolopezvv/itcorp/wiki/Instrucciones-de-Despliegue)
 
+
 **Presentaciones**
 
 * [Presentación Departamento](https://github.com/ernestolopezvv/itcorp/wiki/Presentaci%C3%B3n-Departamento)
@@ -50,3 +52,8 @@
 * [3° Presentación de Avances](https://github.com/ernestolopezvv/itcorp/wiki/Junta-%233)
 
 * [Presentación Final](https://github.com/ernestolopezvv/itcorp/wiki/Presentaci%C3%B3n-Final)
+
+
+**Checklist**
+
+* https://github.com/ernestolopezvv/itcorp/wiki/Checklist
