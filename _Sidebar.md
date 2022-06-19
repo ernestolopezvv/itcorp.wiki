@@ -18,6 +18,10 @@
 
 * [Presentación Departamento](https://github.com/ernestolopezvv/itcorp/wiki/Presentaci%C3%B3n-Departamento)
 
+* [2° Presentación de Avances](https://github.com/ernestolopezvv/itcorp/wiki/Junta-%232)
+
+* [3° Presentación de Avances](https://github.com/ernestolopezvv/itcorp/wiki/Junta-%233)
+
 * [Presentación Final](https://github.com/ernestolopezvv/itcorp/wiki/Presentaci%C3%B3n-Final)
 
 **Software Requirement Specification**
@@ -39,5 +43,7 @@
 * [Checklist](https://github.com/ernestolopezvv/itcorp/wiki/Checklist)
 
 **Plan Despliegue**
+
+* [Plan de Despliegue](https://github.com/ernestolopezvv/itcorp/wiki/Despliegue-Aplicacion)
 
 * [Instrucciones de despliegue](https://github.com/ernestolopezvv/itcorp/wiki/Instrucciones-de-Despliegue)
