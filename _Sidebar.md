@@ -33,7 +33,7 @@
 
 * [Diseño y Bitácora de Pruebas.pdf](https://github.com/ernestolopezvv/itcorp/files/8935032/Diseno.y.Bitacora.de.Pruebas.pdf)
 
-* [Casos de Prueba.xlsx](https://github.com/ernestolopezvv/itcorp/files/8935022/Casos.de.Prueba.xlsx)
+* [Casos de Prueba.xlsx](https://github.com/ernestolopezvv/itcorp/files/8935979/Casos.de.Prueba.xlsx)
 
 * [Pruebas de Aceptacion de Usuario (UAT).xlsx](https://github.com/ernestolopezvv/itcorp/files/8935023/Pruebas.de.Aceptacion.de.Usuario.UAT.xlsx)
 
