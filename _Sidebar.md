@@ -5,6 +5,8 @@
 
 **Planes Involucrados en el Proyecto**
 
+* [Checklist del Proyecto](https://github.com/ernestolopezvv/itcorp/wiki/Checklist)
+
 * [Plan de Calidad y Recursos](https://github.com/ernestolopezvv/itcorp/wiki/Plan-de-Calidad-y-Recursos)
 
 * [Plan de Comunicación](https://github.com/ernestolopezvv/itcorp/wiki/Plan-de-Comunicaci%C3%B3n)
@@ -52,8 +54,3 @@
 * [3° Presentación de Avances](https://github.com/ernestolopezvv/itcorp/wiki/Junta-%233)
 
 * [Presentación Final](https://github.com/ernestolopezvv/itcorp/wiki/Presentaci%C3%B3n-Final)
-
-
-**Checklist**
-
-* https://github.com/ernestolopezvv/itcorp/wiki/Checklist
