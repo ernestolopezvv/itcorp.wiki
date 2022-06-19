@@ -29,6 +29,11 @@
 
 **Diseño y Bitácora de Pruebas**
 
+* [Casos de Prueba.xlsx](https://github.com/ernestolopezvv/itcorp/files/8935022/Casos.de.Prueba.xlsx)
+
+
+* [Pruebas de Aceptacion de Usuario (UAT).xlsx](https://github.com/ernestolopezvv/itcorp/files/8935023/Pruebas.de.Aceptacion.de.Usuario.UAT.xlsx)
+
 
 **Despliegue**
 
