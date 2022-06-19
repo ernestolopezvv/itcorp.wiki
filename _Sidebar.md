@@ -19,6 +19,8 @@
 
 * [WBS](https://github.com/ernestolopezvv/itcorp/wiki/WBS)
 
+* [Plan de Configuraciones.xlsx](https://github.com/ernestolopezvv/itcorp/files/8935986/Plan.de.Configuraciones.xlsx)
+
 
 **Documentación del Diseño**
 
